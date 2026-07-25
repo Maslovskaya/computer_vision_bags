@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.cache
+runs/
+outputs/
+videos/uploaded.mp4
+debug_frame.jpg
+yolov8n.pt
